@@ -1,0 +1,18 @@
+# 忽略 Keil 编译生成的文件夹
+Objects/
+Listings/
+DebugConfig/
+# 忽略特定的中间文件
+*.obj
+*.lst
+*.lnp
+*.build
+*.htm
+*.dep
+*.axf
+*.sct
+*.map
+*.iex
+# 忽略 Keil 界面配置文件
+*.uvguix.*
+*.uvoptx
